@@ -1,0 +1,478 @@
+{"data":{"log_version":3,"version":"=2.0.0-preview.193"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.193","name":"MainReportVersion","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.006303Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\arthu\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.006327Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"debug","msg":"No platform credentials found, skipping remote license","name":"Generic","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.012407Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"debug","msg":"Requesting trial license from https://cloud.getdbt.com/api/private/trial-licenses/","name":"Generic","pid":17068,"thread":"main","ts":"2026-06-30T15:41:26.349770Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"debug","msg":"Trial license retrieved","name":"Generic","pid":17068,"thread":"main","ts":"2026-06-30T15:41:26.618479Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"debug","msg":"License loaded from trial license server","name":"Generic","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.697012Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-06-30T15:41:26+00:00\",\n  \"expires_at\": \"2026-07-14T15:41:24+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"4dd36989cd2422b5df1f66ba90fda1ab27bdaf346a935536244e866a93762248\",\n  \"days_remaining\": 13,\n  \"trial_start_date\": \"2026-06-30T15:41:24+00:00\"\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"info","msg":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-06-30T15:41:26+00:00\",\n  \"expires_at\": \"2026-07-14T15:41:24+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"4dd36989cd2422b5df1f66ba90fda1ab27bdaf346a935536244e866a93762248\",\n  \"days_remaining\": 13,\n  \"trial_start_date\": \"2026-06-30T15:41:24+00:00\"\n}","name":"ShowNode","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.770881Z"}}
+{"data":{"completed_at":"2026-06-30T15:41:26.785834Z","elapsed":0.7796666026115417,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019f1931-4073-7672-8e93-f31f0ff2d7a1","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [779ms]","name":"CommandCompleted","pid":17068,"thread":"tokio-rt-worker","ts":"2026-06-30T15:41:26.785951Z"}}
+==================== 2026-06-30T16:13:39.920203Z | 019f194e-c2ce-7532-ae34-136c917b3962 ====================
+==================== 2026-06-30T16:15:08.051018Z | 019f1950-1b11-7c02-81d6-4d632fa9cc25 ====================
+16:15:08.051152 [info ]: Installing dbt project and profile setup
+16:15:08.080663 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:15:08.080987 [info ]: Success Project created successfully!
+16:15:08.081115 [info ]: Info Project name: jaffle_shop
+16:15:08.081176 [info ]: Info Project directory: jaffle_shop
+16:15:08.081239 [info ]: Info Setting up your profile...
+16:15:08.081421 [info ]: Info Creating new profile...
+16:15:11.683399 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+==================== 2026-06-30T16:38:41.032459Z | 019f1965-aa87-7050-a7eb-0931d165f773 ====================
+16:38:41.032579 [info ]: Installing dbt project and profile setup
+16:38:41.034498 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+16:38:41.051644 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:38:41.051851 [info ]: Success Project created successfully!
+16:38:41.051956 [info ]: Info Project name: jaffle_shop_1
+16:38:41.052063 [info ]: Info Project directory: jaffle_shop_1
+16:38:41.052177 [info ]: Info Setting up your profile...
+16:38:41.052393 [info ]: Info Creating new profile...
+16:38:42.928618 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+16:40:30.906884 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+16:40:30.907017 [info ]: Validating profile inputs, adapters, and connection
+
+16:40:30.907105 [info ]: dbt-fusion 2.0.0-preview.193
+16:40:30.907371 [info ]: Started loading project
+16:40:30.908894 [info ]: Loading ~/.dbt/profiles.yml
+16:40:30.913792 [info ]: Finished loading project [  0.01s]
+16:40:30.913961 [info ]: Started debugging
+16:40:30.914024 [info ]: Debugging profile: dev
+16:40:30.914098 [info ]: Debugging dbt version: 2.0.0-preview.193
+16:40:30.914186 [info ]: Debugging platform: windows x86_64 (windows)
+16:40:30.914290 [info ]: Debugging adapter type: bigquery (remote)
+16:40:30.941528 [info ]: Debugging dependencies:
+  git: OK
+16:40:30.941756 [info ]: Debugging connection:
+  "database": "dbt training",
+  "schema": "hip-watch-499815-q4",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+16:40:30.942114 [info ]: Finished debugging [  0.03s]
+16:40:30.942244 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+Configuration Error: Keyfile 'C:\Users\arthu\Downloads\hip-watch-499815-q4-2f692033d4fa' does not exist
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+16:40:31.314733 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [1m 50s]
+==================== 2026-06-30T16:40:52.900926Z | 019f1967-ada3-7ac3-ab1b-761058dd3ba1 ====================
+16:40:52.901056 [info ]: Installing dbt project and profile setup
+16:40:52.902907 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_2' instead
+16:40:52.921423 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:40:52.921624 [info ]: Success Project created successfully!
+16:40:52.921725 [info ]: Info Project name: jaffle_shop_2
+16:40:52.921809 [info ]: Info Project directory: jaffle_shop_2
+16:40:52.921880 [info ]: Info Setting up your profile...
+16:40:52.922193 [info ]: Loading ~/.dbt/profiles.yml
+16:40:52.922605 [info ]: Info Creating new profile...
+16:40:54.006248 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+16:41:28.617359 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+16:41:28.617494 [info ]: Validating profile inputs, adapters, and connection
+
+16:41:28.617581 [info ]: dbt-fusion 2.0.0-preview.193
+16:41:28.617829 [info ]: Started loading project
+16:41:28.618846 [info ]: Loading ~/.dbt/profiles.yml
+16:41:28.623949 [info ]: Finished loading project [  0.01s]
+16:41:28.624059 [info ]: Started debugging
+16:41:28.624107 [info ]: Debugging profile: dev
+16:41:28.624183 [info ]: Debugging dbt version: 2.0.0-preview.193
+16:41:28.624239 [info ]: Debugging platform: windows x86_64 (windows)
+16:41:28.624297 [info ]: Debugging adapter type: bigquery (remote)
+16:41:28.649339 [info ]: Debugging dependencies:
+  git: OK
+16:41:28.649515 [info ]: Debugging connection:
+  "database": "dbt training",
+  "schema": "hip-watch-499815-q4-2f692033d4fa",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+16:41:29.340108 [debug]: Query executed on node unknown:
+select 1 as id
+16:41:30.340192 [info ]: Finished debugging [  1.72s]
+16:41:30.340414 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[BigQuery] googleapi: Error 400: Invalid project ID 'dbt training'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash., invalid
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+16:41:30.680249 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [37.8s]
+==================== 2026-06-30T16:41:51.634750Z | 019f1968-9311-76e0-b3c9-630af1aa852a ====================
+16:41:51.634875 [info ]: Installing dbt project and profile setup
+16:41:51.636812 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_3' instead
+16:41:51.653629 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:41:51.653839 [info ]: Success Project created successfully!
+16:41:51.653926 [info ]: Info Project name: jaffle_shop_3
+16:41:51.654028 [info ]: Info Project directory: jaffle_shop_3
+16:41:51.654136 [info ]: Info Setting up your profile...
+16:41:51.654481 [info ]: Loading ~/.dbt/profiles.yml
+16:41:51.654909 [info ]: Info Creating new profile...
+16:41:52.911002 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+16:42:23.994122 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+16:42:23.994244 [info ]: Validating profile inputs, adapters, and connection
+
+16:42:23.994310 [info ]: dbt-fusion 2.0.0-preview.193
+16:42:23.994536 [info ]: Started loading project
+16:42:23.995560 [info ]: Loading ~/.dbt/profiles.yml
+16:42:24.000648 [info ]: Finished loading project [  0.01s]
+16:42:24.000754 [info ]: Started debugging
+16:42:24.000823 [info ]: Debugging profile: dev
+16:42:24.000907 [info ]: Debugging dbt version: 2.0.0-preview.193
+16:42:24.000964 [info ]: Debugging platform: windows x86_64 (windows)
+16:42:24.001027 [info ]: Debugging adapter type: bigquery (remote)
+16:42:24.025891 [info ]: Debugging dependencies:
+  git: OK
+16:42:24.026063 [info ]: Debugging connection:
+  "database": "dbt-training-501016 ",
+  "schema": "hip-watch-499815-q4-2f692033d4fa",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+16:42:24.206133 [debug]: Query executed on node unknown:
+select 1 as id
+16:42:25.206350 [info ]: Finished debugging [  1.21s]
+16:42:25.206546 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[BigQuery] googleapi: Error 400: Invalid project ID 'dbt-training-501016 '. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash., invalid
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+16:42:25.552709 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [33.9s]
+==================== 2026-06-30T16:43:41.623303Z | 019f196a-40b5-74a0-8e67-d1bfa941567c ====================
+16:43:41.623422 [info ]: Installing dbt project and profile setup
+16:43:41.625229 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_4' instead
+16:43:41.642526 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:43:41.642745 [info ]: Success Project created successfully!
+16:43:41.642853 [info ]: Info Project name: jaffle_shop_4
+16:43:41.642947 [info ]: Info Project directory: jaffle_shop_4
+16:43:41.643040 [info ]: Info Setting up your profile...
+16:43:41.643432 [info ]: Loading ~/.dbt/profiles.yml
+16:43:41.643901 [info ]: Info Creating new profile...
+16:43:42.700305 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+16:44:02.214224 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+16:44:02.214337 [info ]: Validating profile inputs, adapters, and connection
+
+16:44:02.214414 [info ]: dbt-fusion 2.0.0-preview.193
+16:44:02.214627 [info ]: Started loading project
+16:44:02.215586 [info ]: Loading ~/.dbt/profiles.yml
+16:44:02.222943 [info ]: Finished loading project [  0.01s]
+16:44:02.223092 [info ]: Started debugging
+16:44:02.223166 [info ]: Debugging profile: dev
+16:44:02.223291 [info ]: Debugging dbt version: 2.0.0-preview.193
+16:44:02.223397 [info ]: Debugging platform: windows x86_64 (windows)
+16:44:02.223495 [info ]: Debugging adapter type: bigquery (remote)
+16:44:02.248146 [info ]: Debugging dependencies:
+  git: OK
+16:44:02.248391 [info ]: Debugging connection:
+  "database": "dbt-training-501016",
+  "schema": "hip-watch-499815-q4-2f692033d4fa",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+16:44:02.743832 [debug]: Query executed on node unknown:
+select 1 as id
+16:44:03.743925 [info ]: Finished debugging [  1.52s]
+16:44:03.744156 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[BigQuery] googleapi: Error 403: Access Denied: Project dbt-training-501016: User does not have bigquery.jobs.create permission in project dbt-training-501016., accessDenied
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+16:44:04.170996 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [22.5s]
+==================== 2026-06-30T16:44:43.935778Z | 019f196b-341e-7800-9813-0ed936e493c3 ====================
+16:44:43.935899 [info ]: Installing dbt project and profile setup
+16:44:43.937883 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_5' instead
+16:44:43.956059 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+16:44:43.956268 [info ]: Success Project created successfully!
+16:44:43.956345 [info ]: Info Project name: jaffle_shop_5
+16:44:43.956414 [info ]: Info Project directory: jaffle_shop_5
+16:44:43.956501 [info ]: Info Setting up your profile...
+16:44:43.956814 [info ]: Loading ~/.dbt/profiles.yml
+16:44:43.957295 [info ]: Info Creating new profile...
+16:44:45.071386 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+16:45:24.843545 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+16:45:24.843660 [info ]: Validating profile inputs, adapters, and connection
+
+16:45:24.843737 [info ]: dbt-fusion 2.0.0-preview.193
+16:45:24.843949 [info ]: Started loading project
+16:45:24.844915 [info ]: Loading ~/.dbt/profiles.yml
+16:45:24.853810 [info ]: Finished loading project [  0.01s]
+16:45:24.853949 [info ]: Started debugging
+16:45:24.854006 [info ]: Debugging profile: dev
+16:45:24.854067 [info ]: Debugging dbt version: 2.0.0-preview.193
+16:45:24.854155 [info ]: Debugging platform: windows x86_64 (windows)
+16:45:24.854238 [info ]: Debugging adapter type: bigquery (remote)
+16:45:24.879758 [info ]: Debugging dependencies:
+  git: OK
+16:45:24.879934 [info ]: Debugging connection:
+  "database": "hip-watch-499815-q4",
+  "schema": "hip-watch-499815-q4-2f692033d4fa",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+16:45:27.640588 [debug]: Query executed on node unknown:
+select 1 as id
+16:45:27.640747 [info ]: Debugging connection test: OK
+16:45:27.640994 [info ]: Debugged All checks passed!
+16:45:27.641196 [info ]: Finished debugging [  2.79s]
+16:45:27.994724 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [44.1s]
+==================== 2026-06-30T17:44:34.724043Z | 019f19a1-fea2-7361-8609-3f10401363a4 ====================
+17:44:34.724135 [info ]: Installing dbt project and profile setup
+17:44:34.744460 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+17:44:34.744672 [info ]: Success Project created successfully!
+17:44:34.744769 [info ]: Info Project name: jaffle_shop
+17:44:34.744852 [info ]: Info Project directory: jaffle_shop
+17:44:34.744933 [info ]: Info Setting up your profile...
+17:44:34.745236 [info ]: Loading ~/.dbt/profiles.yml
+17:44:34.745585 [info ]: Info Creating new profile...
+17:44:36.329309 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+17:44:57.392019 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+17:44:57.392153 [info ]: Validating profile inputs, adapters, and connection
+
+17:44:57.392270 [info ]: dbt-fusion 2.0.0-preview.193
+17:44:57.392463 [info ]: Started loading project
+17:44:57.393157 [info ]: Loading ~/.dbt/profiles.yml
+17:44:57.398898 [info ]: Finished loading project [  0.01s]
+17:44:57.398994 [info ]: Started debugging
+17:44:57.399036 [info ]: Debugging profile: dev
+17:44:57.399105 [info ]: Debugging dbt version: 2.0.0-preview.193
+17:44:57.399172 [info ]: Debugging platform: windows x86_64 (windows)
+17:44:57.399255 [info ]: Debugging adapter type: bigquery (remote)
+17:44:57.424568 [info ]: Debugging dependencies:
+  git: OK
+17:44:57.424721 [info ]: Debugging connection:
+  "database": "hip-watch-499815-q4",
+  "schema": "hip-watch-499815-q4-2f692033d4fa",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+17:44:59.818640 [debug]: Query executed on node unknown:
+select 1 as id
+17:44:59.818742 [info ]: Debugging connection test: OK
+17:44:59.818941 [info ]: Debugged All checks passed!
+17:44:59.819108 [info ]: Finished debugging [  2.42s]
+17:45:00.226306 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [25.5s]
+==================== 2026-06-30T17:54:47.521121Z | 019f19ab-585f-74f2-ac19-d1c6fa62ff01 ====================
+17:54:47.521219 [info ]: Installing dbt project and profile setup
+17:54:47.542572 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+17:54:47.542776 [info ]: Success Project created successfully!
+17:54:47.542873 [info ]: Info Project name: jaffle_shop
+17:54:47.542961 [info ]: Info Project directory: jaffle_shop
+17:54:47.543036 [info ]: Info Setting up your profile...
+17:54:47.543388 [info ]: Loading ~/.dbt/profiles.yml
+17:54:47.544079 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+17:54:57.168588 [info ]: Info Editing existing profile...
+17:54:58.238411 [info ]: Editing existing profile - skipping cloud config fetch
+17:55:25.717803 [info ]: Info Backup created at C:\Users\arthu\.dbt\profiles.yml.bkp
+17:55:25.718249 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+17:55:25.718345 [info ]: Validating profile inputs, adapters, and connection
+
+17:55:25.718428 [info ]: dbt-fusion 2.0.0-preview.193
+17:55:25.718620 [info ]: Started loading project
+17:55:25.719349 [info ]: Loading ~/.dbt/profiles.yml
+17:55:25.724664 [info ]: Finished loading project [  0.01s]
+17:55:25.724758 [info ]: Started debugging
+17:55:25.724810 [info ]: Debugging profile: dev
+17:55:25.724884 [info ]: Debugging dbt version: 2.0.0-preview.193
+17:55:25.724948 [info ]: Debugging platform: windows x86_64 (windows)
+17:55:25.725014 [info ]: Debugging adapter type: bigquery (remote)
+17:55:25.750105 [info ]: Debugging dependencies:
+  git: OK
+17:55:25.750326 [info ]: Debugging connection:
+  "database": "hip-watch-499815-q4",
+  "schema": "hip-watch-499815-q4",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+17:55:26.792892 [debug]: Query executed on node unknown:
+select 1 as id
+17:55:26.792970 [info ]: Debugging connection test: OK
+17:55:26.793190 [info ]: Debugged All checks passed!
+17:55:26.793351 [info ]: Finished debugging [  1.07s]
+17:55:27.171836 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [39.7s]
+==================== 2026-06-30T17:56:57.759595Z | 019f19ad-551e-7011-95c2-43713230286d ====================
+17:56:57.759668 [info ]: Installing dbt project and profile setup
+17:56:57.761446 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+17:56:57.780173 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+17:56:57.780363 [info ]: Success Project created successfully!
+17:56:57.780448 [info ]: Info Project name: jaffle_shop_1
+17:56:57.780535 [info ]: Info Project directory: jaffle_shop_1
+17:56:57.780625 [info ]: Info Setting up your profile...
+17:56:57.780921 [info ]: Loading ~/.dbt/profiles.yml
+17:56:57.781330 [info ]: Profile 'jaffle_shop_1' already exists. You can choose how to proceed.
+17:57:00.028841 [info ]: Info Editing existing profile...
+17:57:00.620987 [info ]: Editing existing profile - skipping cloud config fetch
+17:57:13.457112 [info ]: Info Backup created at C:\Users\arthu\.dbt\profiles.yml.bkp
+17:57:13.457522 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+17:57:13.457623 [info ]: Validating profile inputs, adapters, and connection
+
+17:57:13.457685 [info ]: dbt-fusion 2.0.0-preview.193
+17:57:13.457879 [info ]: Started loading project
+17:57:13.458631 [info ]: Loading ~/.dbt/profiles.yml
+17:57:13.465717 [info ]: Finished loading project [  0.01s]
+17:57:13.465806 [info ]: Started debugging
+17:57:13.465866 [info ]: Debugging profile: dev
+17:57:13.465938 [info ]: Debugging dbt version: 2.0.0-preview.193
+17:57:13.466048 [info ]: Debugging platform: windows x86_64 (windows)
+17:57:13.466178 [info ]: Debugging adapter type: bigquery (remote)
+17:57:13.492079 [info ]: Debugging dependencies:
+  git: OK
+17:57:13.492304 [info ]: Debugging connection:
+  "database": "dbt training",
+  "schema": "dbt_training_jaffle",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+17:57:13.492605 [info ]: Finished debugging [  0.03s]
+17:57:13.492725 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+Configuration Error: Keyfile 'C:\Users\arthu\Downloads\hip-watch-499815-q4-2f692033d4fa' does not exist
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+17:57:13.856171 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [16.1s]
+==================== 2026-06-30T17:57:28.541392Z | 019f19ad-cd5c-7f13-88a0-f82c2651b3d9 ====================
+17:57:28.541464 [info ]: Installing dbt project and profile setup
+17:57:28.543555 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_3' instead
+17:57:28.560678 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+17:57:28.560902 [info ]: Success Project created successfully!
+17:57:28.561000 [info ]: Info Project name: jaffle_shop_3
+17:57:28.561092 [info ]: Info Project directory: jaffle_shop_3
+17:57:28.561189 [info ]: Info Setting up your profile...
+17:57:28.561528 [info ]: Loading ~/.dbt/profiles.yml
+17:57:28.561967 [info ]: Profile 'jaffle_shop_3' already exists. You can choose how to proceed.
+17:57:29.647793 [info ]: Info Editing existing profile...
+17:57:30.392346 [info ]: Editing existing profile - skipping cloud config fetch
+17:57:58.114139 [info ]: Info Backup created at C:\Users\arthu\.dbt\profiles.yml.bkp
+17:57:58.114575 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+17:57:58.114677 [info ]: Validating profile inputs, adapters, and connection
+
+17:57:58.114758 [info ]: dbt-fusion 2.0.0-preview.193
+17:57:58.114933 [info ]: Started loading project
+17:57:58.115748 [info ]: Loading ~/.dbt/profiles.yml
+17:57:58.121110 [info ]: Finished loading project [  0.01s]
+17:57:58.121196 [info ]: Started debugging
+17:57:58.121238 [info ]: Debugging profile: dev
+17:57:58.121298 [info ]: Debugging dbt version: 2.0.0-preview.193
+17:57:58.121360 [info ]: Debugging platform: windows x86_64 (windows)
+17:57:58.121458 [info ]: Debugging adapter type: bigquery (remote)
+17:57:58.147049 [info ]: Debugging dependencies:
+  git: OK
+17:57:58.147178 [info ]: Debugging connection:
+  "database": "dbt-training-501016 ",
+  "schema": "dbt_training_jaffle",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+17:57:59.551107 [debug]: Query executed on node unknown:
+select 1 as id
+17:58:00.551795 [info ]: Finished debugging [  2.43s]
+17:58:00.551963 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[BigQuery] googleapi: Error 400: Invalid project ID 'dbt-training-501016 '. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash., invalid
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+17:58:00.968989 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [32.4s]
+==================== 2026-06-30T17:58:25.359067Z | 019f19ae-ab4d-7ce0-8b9d-3927a31c8d1a ====================
+17:58:25.359150 [info ]: Installing dbt project and profile setup
+17:58:25.386305 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+17:58:25.386506 [info ]: Success Project created successfully!
+17:58:25.386587 [info ]: Info Project name: jaffle_shop
+17:58:25.386683 [info ]: Info Project directory: jaffle_shop
+17:58:25.386759 [info ]: Info Setting up your profile...
+17:58:25.387044 [info ]: Loading ~/.dbt/profiles.yml
+17:58:25.387449 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+17:58:28.232822 [info ]: Info Editing existing profile...
+17:58:29.173076 [info ]: Editing existing profile - skipping cloud config fetch
+17:58:59.464409 [info ]: Info Backup created at C:\Users\arthu\.dbt\profiles.yml.bkp
+17:58:59.464811 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+17:58:59.464907 [info ]: Validating profile inputs, adapters, and connection
+
+17:58:59.464978 [info ]: dbt-fusion 2.0.0-preview.193
+17:58:59.465158 [info ]: Started loading project
+17:58:59.465861 [info ]: Loading ~/.dbt/profiles.yml
+17:58:59.471458 [info ]: Finished loading project [  0.01s]
+17:58:59.471549 [info ]: Started debugging
+17:58:59.471590 [info ]: Debugging profile: dev
+17:58:59.471658 [info ]: Debugging dbt version: 2.0.0-preview.193
+17:58:59.471736 [info ]: Debugging platform: windows x86_64 (windows)
+17:58:59.471827 [info ]: Debugging adapter type: bigquery (remote)
+17:58:59.496948 [info ]: Debugging dependencies:
+  git: OK
+17:58:59.497197 [info ]: Debugging connection:
+  "database": "hip-watch-499815-q4",
+  "schema": "dbt_training_jaffle",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+17:59:03.443103 [debug]: Query executed on node unknown:
+select 1 as id
+17:59:03.443190 [info ]: Debugging connection test: OK
+17:59:03.443389 [info ]: Debugged All checks passed!
+17:59:03.443542 [info ]: Finished debugging [  3.97s]
+17:59:03.789485 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [38.4s]
+==================== 2026-06-30T18:02:10.046491Z | 019f19b2-18fd-76d2-8d76-b9d91cd57952 ====================
+18:02:10.046651 [info ]: Installing dbt project and profile setup
+18:02:10.065653 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:02:10.065893 [info ]: Success Project created successfully!
+18:02:10.065994 [info ]: Info Project name: jaffle_shop
+18:02:10.066097 [info ]: Info Project directory: jaffle_shop
+18:02:10.066204 [info ]: Info Setting up your profile...
+18:02:10.066614 [info ]: Loading ~/.dbt/profiles.yml
+18:02:10.067394 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+18:02:12.967545 [info ]: Info Creating new profile...
+18:02:13.983249 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+18:02:59.720780 [info ]: Info Backup created at C:\Users\arthu\.dbt\profiles.yml.bkp
+18:02:59.721203 [info ]: Success Profile written to C:\Users\arthu\.dbt\profiles.yml
+18:02:59.721314 [info ]: Validating profile inputs, adapters, and connection
+
+18:02:59.721393 [info ]: dbt-fusion 2.0.0-preview.193
+18:02:59.721612 [info ]: Started loading project
+18:02:59.722612 [info ]: Loading ~/.dbt/profiles.yml
+18:02:59.723228 [info ]: Finished loading project [  0.00s]
+18:02:59.723345 [info ]: Started debugging
+18:02:59.723388 [info ]: Debugging profile: dev
+18:02:59.723446 [info ]: Debugging dbt version: 2.0.0-preview.193
+18:02:59.723525 [info ]: Debugging platform: windows x86_64 (windows)
+18:02:59.723609 [info ]: Debugging adapter type: bigquery (remote)
+18:02:59.746320 [info ]: Debugging dependencies:
+  git: OK
+18:02:59.746491 [info ]: Debugging connection:
+  "database": "hip-watch-499815-q4",
+  "schema": "dbt_training_jaffle",
+  "method": "service-account",
+  "location": "europe-west1",
+  "dataproc_batch": null
+18:03:01.611550 [debug]: Query executed on node unknown:
+select 1 as id
+18:03:01.611646 [info ]: Debugging connection test: OK
+18:03:01.611857 [info ]: Debugged All checks passed!
+18:03:01.611998 [info ]: Finished debugging [  1.89s]
+18:03:01.987363 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [51.9s]
